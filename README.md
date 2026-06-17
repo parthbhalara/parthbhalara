@@ -23,9 +23,9 @@
 
 ### 🚀 About Me
 
-I'm an **AI Product Builder** who turns ideas into shipping software — fast. As Head of Product at **Techpix**, I lead AI-driven products from prototype to launch, and I build relentlessly: **100+ apps** spanning AI agents, Telegram bots, internal ERPs, dashboards, and native macOS tools.
+I'm a **product leader** who turns ideas into shipping products — fast. As Head of Product at **Techpix**, I take AI-driven products from idea to launch. I'm not a traditional engineer — I build with **AI**: I've prototyped and shipped **100+ apps** — AI agents, Telegram bots, internal ERPs, and dashboards — using AI-first, no-code tools.
 
-I live at the intersection of **product thinking** and **hands-on building** — I can scope the strategy *and* write the code. I'm equally comfortable shipping a React app, wiring up a Telegram bot to an LLM, or modeling spring-manufacturing math.
+I live at the intersection of **product thinking** and **AI-powered building** — I scope the strategy *and* bring it to life. Whether it's going from a rough idea to a live app, wiring an AI agent into a real workflow, or pricing a spring order, I move fast and ship.
 
 - 🔭 **Building:** AI agents, RAG apps & internal tools that run real businesses
 - 🏭 **Operating:** Product at an AI startup + partner at a precision spring-manufacturing firm
@@ -34,21 +34,23 @@ I live at the intersection of **product thinking** and **hands-on building** —
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ How I Build
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+**🤖 I build with AI**
 
-**AI & Data**
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge&logo=heart&logoColor=white)
+![v0](https://img.shields.io/badge/v0-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Bolt](https://img.shields.io/badge/Bolt-1389FD?style=for-the-badge&logo=stackblitz&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
+**⚙️ My products run on**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Turso](https://img.shields.io/badge/Turso_(libSQL)-4FF8D2?style=for-the-badge&logo=sqlite&logoColor=black)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
@@ -58,7 +60,7 @@ I live at the intersection of **product thinking** and **hands-on building** —
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=parthbhalara&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=6C63FF&icon_color=6C63FF&theme=tokyonight" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=parthbhalara&show_icons=true&count_private=true&hide_border=true&title_color=6C63FF&icon_color=6C63FF&theme=tokyonight" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthbhalara&layout=compact&hide_border=true&title_color=6C63FF&theme=tokyonight" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=parthbhalara&hide_border=true&ring=6C63FF&fire=FF6B35&currStreakLabel=6C63FF&theme=tokyonight" />
