@@ -56,19 +56,6 @@ I live at the intersection of **product thinking** and **AI-powered building** �
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=parthbhalara&show_icons=true&count_private=true&hide_border=true&title_color=6C63FF&icon_color=6C63FF&theme=tokyonight" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthbhalara&layout=compact&hide_border=true&title_color=6C63FF&theme=tokyonight" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=parthbhalara&hide_border=true&ring=6C63FF&fire=FF6B35&currStreakLabel=6C63FF&theme=tokyonight" />
-
-</div>
-
----
-
 ### 🎯 What I'm Working On
 
 | Domain | What I'm building |
