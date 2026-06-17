@@ -28,7 +28,7 @@ I'm a **product leader** who turns ideas into shipping products — fast. As Hea
 I live at the intersection of **product thinking** and **AI-powered building** — I scope the strategy *and* bring it to life. Whether it's going from a rough idea to a live app, wiring an AI agent into a real workflow, or pricing a spring order, I move fast and ship.
 
 - 🔭 **Building:** AI agents, RAG apps & internal tools that run real businesses
-- 🏭 **Operating:** Product at an AI startup + partner at a precision spring-manufacturing firm
+- 🏭 **Operating:** Product at a Tech startup + partner at a precision spring-manufacturing firm
 - 🌱 **Exploring:** Agentic workflows, LLM-powered automation, and the next venture
 - ⚡ **Ethos:** All-in when convicted · optimize for freedom & optionality · ship to learn
 
