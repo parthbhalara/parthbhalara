@@ -56,17 +56,6 @@ I live at the intersection of **product thinking** and **AI-powered building** �
 
 ---
 
-### 🎯 What I'm Working On
-
-| Domain | What I'm building |
-|---|---|
-| 🤖 **AI Products** | LLM agents, RAG tools & PM-automation at Techpix |
-| 🏭 **Arvat Springtech** | Spring calculator, Telegram ordering bot, ERP & CRM |
-| 🌿 **Habuild** | Product/PM tooling for a wellness platform |
-| 🖥️ **Native tooling** | macOS productivity apps in Swift |
-
----
-
 ### 🌐 Connect
 
 <div align="center">
